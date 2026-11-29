@@ -237,3 +237,6 @@ app.include_router(week6_router)
 
 from week7 import router as week7_router
 app.include_router(week7_router)
+
+from week8 import router as week8_router
+app.include_router(week8_router)
